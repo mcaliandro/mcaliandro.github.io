@@ -1,0 +1,24 @@
+/* Loaded after the theme's CSS (params.customCSS in hugo.yaml). */
+
+/* The theme reserves room for a picture; our project cards have none. */
+#projects .card,
+#projects .card .card-body {
+  min-height: 0 !important;
+}
+
+/* Technologies list: use the full width, with more space between the columns
+   (theme: columns of at most 200px, 10px apart). */
+#about ul {
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 4rem;
+}
+@media (max-width: 575.98px) {
+  #about ul {
+    column-gap: 1.5rem;
+  }
+}
+
+/* Top bar logo: white in dark mode, like the name in the heading. */
+body.dark .navbar-brand img {
+  filter: brightness(0) invert(1);
+}

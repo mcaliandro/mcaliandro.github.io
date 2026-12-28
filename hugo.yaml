@@ -1,0 +1,261 @@
+baseURL: "https://mcaliandro.github.io/"
+locale: "en-us"
+title: "Matteo Caliandro"
+theme: hugo-profile
+
+enableRobotsTXT: true
+
+outputs:
+  home: ["HTML", "RSS", "JSON"] # JSON feeds the search box
+
+pagination:
+  pagerSize: 6
+
+# Uncomment when the first post is published (also see navbar.disableSearch).
+# menus:
+#   main:
+#     - identifier: blog
+#       name: Blog
+#       url: /blogs/
+#       weight: 1
+
+# All homepage content lives below. Full reference of the options:
+# themes/hugo-profile/exampleSite/hugo.yaml
+params:
+  title: "Matteo Caliandro"
+  description: "Matteo Caliandro, Platform and DevSecOps Engineer based in Trento, Italy"
+  favicon: "/fav.png" # static/fav.png, made from assets/fav.svg
+  animate: true
+  customCSS: true # loads static/style.css
+
+  navbar:
+    brandName: "Matteo Caliandro" # alt text of the logo; shown instead of it if showBrandLogo is false
+    showBrandLogo: true
+    brandLogo: "/logo.svg" # static/logo.svg
+    disableSearch: true # set to false when there are posts to search
+    stickyNavBar:
+      enable: true
+      showOnScrollUp: true
+    menus:
+      disableAbout: false
+      disableExperience: false
+      disableEducation: false
+      disableProjects: false
+      disableAchievements: false
+      disableContact: true
+
+  hero:
+    enable: true
+    intro: "Hi, my name is"
+    title: "Matteo Caliandro."
+    subtitle: "Platform and DevSecOps Engineer"
+    content: "I build and secure Kubernetes platforms, on-premises and in the cloud, and automate how applications get delivered to them. Based in Trento, Italy."
+    image: /images/me.png
+    roundImage: true
+    bottomImage:
+      enable: true
+    button:
+      enable: true
+      name: "Download CV"
+      url: "/cv.pdf" # static/cv.pdf
+      download: true
+      newPage: false
+    socialLinks:
+      fontAwesomeIcons:
+        - icon: fab fa-github
+          url: https://github.com/mcaliandro
+        - icon: fab fa-linkedin-in
+          url: https://www.linkedin.com/in/mcaliandro
+
+  # The sections below are adapted from cv/en.yaml in the separate "cv" repo.
+  # They are not generated: when the CV changes, update them by hand.
+  about:
+    enable: true
+    title: "About Me"
+    # image: "/images/me.jpg" # put the file in static/images/
+    content: |-
+      I have been working with [Tyto](https://www.tyto.it) since 2022 as a freelance Platform and DevSecOps engineer: cloud and on-premises infrastructures, container orchestration, automation and security of the application lifecycle.
+
+      I hold a Master's degree in Computer Science from the University of Trento, and I am a qualified professional engineer registered with the Order of Engineers. I speak Italian (mother tongue) and English (C1).
+    skills:
+      enable: true
+      title: "Technologies I work with:"
+      items:
+        - "**Kubernetes and virtualization**: Rancher RKE, GKE, AKS, Docker, Proxmox VE, QEMU/KVM, LXC, Incus"
+        - "**Cloud**: Google Cloud Platform, Azure"
+        - "**Infrastructure as Code**: Terraform, Ansible, Helm"
+        - "**CI/CD**: GitLab, GitHub Actions, Jenkins, ArgoCD"
+        - "**Security**: Trivy, kubesec, SAST, Keycloak, OIDC, Kubernetes RBAC"
+        - "**Observability and logs**: Prometheus, Grafana, OpenTelemetry, ElasticSearch, OpenSearch, Logstash, Fluentd, Kibana"
+        - "**Linux**: Debian, Ubuntu Server, Fedora, CentOS/RHEL, Alma Linux, Rocky Linux"
+        - "**Languages and databases**: Bash, Python, Go, SQL, PostgreSQL, MySQL, MongoDB, Redis"
+        - "**AI**: Claude Code, MCP"
+
+  experience:
+    enable: true
+    items:
+      - company: "Tyto"
+        companyUrl: "https://www.tyto.it"
+        jobs:
+          - name: "Platform and DevSecOps Engineer"
+            date: "Feb 2022 - present"
+            content: |
+              Freelance, on projects for public bodies and companies.
+
+              - Provisioning of on-premises (Proxmox VE) and cloud (Google Cloud) infrastructures with Terraform and Ansible.
+              - Management of Kubernetes clusters, on-premises and on GKE and Azure.
+              - CI/CD and application lifecycle management of microservices with GitLab and ArgoCD.
+              - Infrastructure hardening, and security testing of containerized applications.
+              - Integration of authentication and authorization with enterprise identity providers.
+              - Disaster recovery management, log analysis and monitoring.
+      - company: "Arcadia SIT"
+        companyUrl: "https://www.arcadiasit.it"
+        jobs:
+          - name: "DevOps Engineer"
+            date: "Feb 2021 - Jan 2022"
+            content: |
+              Freelance.
+
+              - Management of an on-premises environment of virtualized Linux systems (Proxmox VE).
+              - Provisioning and administration of GKE clusters on Google Cloud with Terraform.
+              - CI/CD and application lifecycle management of microservices with GitLab and ArgoCD.
+              - Security testing and quality reports of containerized applications (Trivy, kubesec, SAST).
+      - company: "FBK"
+        companyUrl: "https://www.fbk.eu/en/"
+        jobs:
+          - name: "Software Engineer (Internship)"
+            date: "Jun 2020 - Jan 2021"
+            content: |
+              Research on Fog and Cloud Computing at Fondazione Bruno Kessler, with the University of Trento.
+
+              - Design and implementation of energy-aware algorithms for scheduling containers on a Kubernetes cluster of battery-powered nodes.
+              - Integration of the algorithms in Kubernetes through Custom Resources and Controllers/Operators.
+              - Monitoring and data collection with Prometheus, Grafana, ElasticSearch and Scaphandre.
+              - Software development in Go and Python.
+      - company: "Netgroup"
+        companyUrl: "https://www.netgroup.it/"
+        jobs:
+          - name: "ICT System Administrator"
+            date: "Sep 2016 - Aug 2019"
+            content: |
+              - Administration of servers and networking assets in a production plant.
+              - Management of Linux servers, and Windows servers with Active Directory.
+              - Disaster recovery management and automated rollback procedures.
+              - Configuration and monitoring of firewalls, routers, switches and VLANs.
+              - Second and third line support for incident management.
+      - company: "Exprivia"
+        companyUrl: "https://www.exprivia.it"
+        jobs:
+          - name: "Software Developer"
+            date: "Feb 2016 - Aug 2016"
+            content: |
+              - Development and maintenance of software for local administrative entities.
+              - Back-end development in Java (JSP and servlets) and PHP, with MySQL and PostgreSQL.
+
+  education:
+    enable: true
+    index: false
+    items:
+      - title: "Professional Engineer Qualification in Computer Science"
+        school:
+          name: "Università Ca' Foscari Venezia"
+          url: "https://www.unive.it/"
+        date: "2022"
+      - title: "MSc in Computer Science"
+        school:
+          name: "Università degli Studi di Trento"
+          url: "https://www.unitn.it/"
+        date: "2019 - 2022"
+        content: |-
+          Final grade: 108/110
+
+          Thesis: *Energy-aware placement of Cloud-native workloads in a robotic environment with Kubernetes*
+      - title: "BSc in Computer Science"
+        school:
+          name: "Università degli Studi di Bari"
+          url: "https://www.uniba.it/"
+        date: "2011 - 2015"
+        content: |-
+          Final grade: 107/110
+
+          Thesis: *An approach to fuzzy granulation of numerical properties in OWL ontologies*
+
+  achievements:
+    enable: true
+    title: "Certifications"
+    items:
+      - title: "Linux Foundation Certified System Administrator (LFCS)"
+        content: "Valid Sep 2025 - Sep 2027"
+      - title: "Certified Kubernetes Security Specialist (CKS)"
+        content: "Valid Aug 2024 - Aug 2026"
+      - title: "Certified Kubernetes Administrator (CKA)"
+        content: "Valid Feb 2023 - Feb 2026"
+
+  projects:
+    enable: true
+    items: # optional per item: image, links (icon + url), featured (name + link)
+      - title: "Ansible role: Kubernetes"
+        content: "Installs and configures on-premises Kubernetes clusters with kubeadm."
+        badges: ["Ansible", "Kubernetes", "kubeadm"]
+        links:
+          - icon: fab fa-github
+            url: https://github.com/mcaliandro/ansible-role-kubernetes
+      - title: "Ansible role: Linux"
+        content: "Base setup of Linux hosts: packages, hostname, sshd, sysctl, kernel modules, swap file and snapd removal."
+        badges: ["Ansible", "Linux"]
+        links:
+          - icon: fab fa-github
+            url: https://github.com/mcaliandro/ansible-role-linux
+      - title: "Ansible role: Users"
+        content: "Manages Linux users and groups, sudoers and authorized SSH keys."
+        badges: ["Ansible", "Linux", "SSH"]
+        links:
+          - icon: fab fa-github
+            url: https://github.com/mcaliandro/ansible-role-users
+      - title: "Ansible role: Fail2ban"
+        content: "Installs and configures fail2ban on Linux hosts."
+        badges: ["Ansible", "Linux", "Security"]
+        links:
+          - icon: fab fa-github
+            url: https://github.com/mcaliandro/ansible-role-fail2ban
+      - title: "Ansible role: GitLab"
+        content: "Installs and configures GitLab instances (Omnibus)."
+        badges: ["Ansible", "GitLab"]
+        links:
+          - icon: fab fa-github
+            url: https://github.com/mcaliandro/ansible-role-gitlab
+      - title: "Ansible role: GitLab Runner"
+        content: "Installs, configures and registers GitLab runners."
+        badges: ["Ansible", "GitLab", "CI/CD"]
+        links:
+          - icon: fab fa-github
+            url: https://github.com/mcaliandro/ansible-role-gitlab-runner
+
+  contact:
+    enable: false # the address is public once enabled
+    content: "Have a question or just want to say hi? Drop me a line."
+    btnName: "Mail me"
+    btnLink: "mailto:TODO@example.com"
+
+  footer:
+    recentPosts: # appears by itself once there is a published post
+      path: "blogs"
+      count: 3
+      title: "Recent Posts"
+      enable: true
+    socialNetworks:
+      github: https://github.com/mcaliandro
+      linkedin: https://www.linkedin.com/in/mcaliandro
+
+  singlePages:
+    socialShare: true
+    readTime:
+      enable: true
+      content: "min read"
+    scrollprogress:
+      enable: true
+
+  terms:
+    read: "Read"
+    toc: "Table Of Contents"
+    copyright: "All rights reserved"
